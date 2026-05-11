@@ -1,0 +1,113 @@
+body {
+font-family: Arial;
+background-color: #f4f7fb;
+margin: 0;
+}
+.page-wrap {
+padding: 20px;
+}
+
+header {
+background-color: #dbeafe;
+border: 2px solid #93c5fd;
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;
+}
+.form-and-review {
+display: flex;
+gap: 20px;
+}
+.form-panel,
+.review-panel {
+background-color: white;
+border: 2px solid #cbd5e1;
+border-radius: 10px;
+padding: 20px;
+}
+.form-panel {
+flex: 1.3;
+}
+.review-panel {
+flex: 1;
+min-height: 400px;
+}
+fieldset {
+margin-bottom: 20px;
+border-radius: 10px;
+border: 2px solid #cbd5e1;
+padding: 15px;
+}
+.form-table {
+width: 100%;
+}
+.form-table td {
+padding: 10px;
+
+}
+.form-table td:first-child {
+width: 180px;
+font-weight: bold;
+}
+input,
+select,
+textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #94a3b8;
+border-radius: 6px;
+}
+.checkbox-grid,
+.radio-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 8px;
+}
+.group-block {
+margin-bottom: 20px;
+}
+.group-label {
+font-weight: bold;
+margin-bottom: 10px;
+display: block;
+}
+.slider-wrap {
+display: flex;
+gap: 15px;
+align-items: center;
+}
+.button-row {
+display: flex;
+gap: 12px;
+}
+
+button {
+border: none;
+border-radius: 8px;
+padding: 12px 18px;
+color: white;
+font-weight: bold;
+cursor: pointer;
+}
+#reviewBtn {
+background-color: #2563eb;
+}
+#submitBtn {
+background-color: #16a34a;
+}
+#resetBtn {
+background-color: #dc2626;
+}
+.field-error {
+color: red;
+font-size: 13px;
+}
+.review-table {
+width: 100%;
+border-collapse: collapse;
+}
+.review-table td,
+.review-table th {
+border: 1px solid #cbd5e1;
+padding: 10px;
+}
